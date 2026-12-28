@@ -14,9 +14,9 @@ I build **custom WordPress solutions**, **full-stack web products**, and **pract
 
 | Project | What it is | Main technologies |
 |---|---|---|
-| **[Athena Gym](https://diego-super-pro.github.io/portfolio/athena-gym.html)** | Multi-role fitness platform for athletes, coaches and gyms: training, progress, messaging and administration. [Product site](https://athenagym.app/) | React Native, Expo, TypeScript, Supabase |
+| **[Athena Gym](https://diego-super-pro.github.io/portfolio/athena-gym.html)** | Published Android fitness platform for athletes, coaches and gyms: adaptive training plans based on gym equipment, workout logging, progress tracking, messaging and gym administration. [Product site](https://athenagym.app/) · [Google Play](https://play.google.com/store/apps/details?id=com.athenagym.app) | React Native, Expo, TypeScript, Supabase, PostgreSQL |
 | **[Chativia](https://diego-super-pro.github.io/portfolio/chativia.html)** | Multi-tenant embeddable AI assistant with human handoff and business inbox; under active development. [Product site](https://chativia.app/) and [public demo](https://chativia.app/c/demo-chativia). | Node.js, TypeScript, React, Prisma, PostgreSQL |
-| **[Linko Commander](https://diego-super-pro.github.io/portfolio/linko-commander.html)** | Private MCP-based developer tooling for controlled local operations, Git workflows and Android QA. | Node.js, TypeScript, MCP, automation |
+| **[Linko Commander](https://diego-super-pro.github.io/portfolio/linko-commander.html)** | Private developer workflow automation platform powered by MCP. Connects AI assistants to local files, terminals, Git, browser and Android QA tools through permission-controlled operations. | Node.js, TypeScript, MCP, automation |
 | **[WordPress engineering](https://diego-super-pro.github.io/portfolio/#wordpress)** | Custom plugins, WooCommerce, PHP, integrations, maintenance, performance and technical SEO across client projects. | WordPress, PHP, JavaScript, REST APIs |
 
 ### Technical areas
@@ -30,11 +30,11 @@ I build **custom WordPress solutions**, **full-stack web products**, and **pract
 
 ### Public project pages (no proprietary code)
 
-- 🏋️ **Athena Gym:** https://diego-super-pro.github.io/portfolio/athena-gym.html
+- 🏋️ **Athena Gym:** https://diego-super-pro.github.io/portfolio/athena-gym.html · [Google Play listing](https://play.google.com/store/apps/details?id=com.athenagym.app)
 - 💬 **Chativia:** https://diego-super-pro.github.io/portfolio/chativia.html
 - 🧩 **Linko Commander:** https://diego-super-pro.github.io/portfolio/linko-commander.html
 
-These are public case studies, not the private repositories. Athena Gym and Chativia also have public product websites; Linko Commander does not expose a public development server.
+These are public case studies, not the private repositories. Athena Gym is available on [Google Play](https://play.google.com/store/apps/details?id=com.athenagym.app); Athena Gym and Chativia also have public product websites. Linko Commander does not expose a public development server.
 
 ### Let's collaborate
 
